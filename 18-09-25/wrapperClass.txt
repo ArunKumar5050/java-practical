@@ -1,0 +1,18 @@
+Wrapper classes in java 
+Wrapper calsses provide object representation for primitive data types (e.g. int > Integer )
+they are immmutable and part of java.lang package
+
+a) byte-> byte
+b) short -> Short 
+c) int → Integer
+d) long → Long
+e) float → Float
+f) double → Double
+g) char → Character
+h) boolean → Boolean
+
+Why use wrapper classes 
+a) they allow null values
+b) enables primitive in collections(e.g. ArrayList<Integer>) 
+c) provide many utility methods (e.g. Integer.parseInt)
+d) supports generics and reflections

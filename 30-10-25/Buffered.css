@@ -1,0 +1,33 @@
+/* 
+What is a Buffered Reader ?
+>> when reading a file data or writing some content to it, if the file size is large it takes time for code exceution
+>> to prevent this we use the Buffered Stream type
+>> BufferedReader and Writer stores the data into a temporary memory  and processes that data in the form of small chunks.
+>> this makes the input/output process much faster.
+
+'BUFFERED READER'
+> reads the texts efficiently
+> reads the data line by line
+> methods are - read()- reads single character, readLine()- reads the whole line at a time, close()
+
+'BUFFERED WRITER'
+>writes the text efficienty
+> holds the data in buffer. writes in bulk
+> methods are - write(), newline(), flush(), close()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+*/

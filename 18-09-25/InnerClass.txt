@@ -1,0 +1,31 @@
+Inner Classes in Java
+
+An inner class (isko nested class bhi bolte hai) is a class defined inside another class. It has access to the outer class's members (even private ones) and is useful for logical grouping.
+
+>TYPES:
+
+a.) Non-static inner classes
+
+b.) Static inner classes
+
+c.) Local inner classes
+
+d.) Anonymous inner classes
+
+>Uses:
+
+1. Code Modularity
+
+2. Reduce namespace pollution
+
+3. Critical for GUI event handling and data structures
+
+and
+
+>Errors:
+
+a. memory leaks
+
+b. overusing of anonymous inner classes
+
+c. confusion between static and non static instantiation.

@@ -1,0 +1,10 @@
+  what is reflection in java ?
+ reflection is a feature in Java that allows running programs to inspect and modify the runtime behavior of the classes , methods, and fields and the constructors.  it bypasses the java's normal compile -time check , enabling dynamic operations at the run time.
+
+  2 why reflection bytes?
+  the term reflection bytes refers to how the reflection API intrectr wit the row bytecod3e methadata inside (.class) file. evry (.class) file contains bytes structured like constant constant pool method tables fields tables and the annotations the JVM loads these bytes into the memory and the reflection API provide high level interface to read modified them modified
+
+ 3. how reflection works internally?
+   a)You right and file a Java file produce (.class) file
+   b)JVM lauds the class bytes into the memory
+   c) Reflection API (class, method ,field, constructor) provide access to that bytecode metadata d) for example Class.getDeclaredField() Method.invoke()

@@ -1,0 +1,21 @@
+## EXCEPTION HANDLING IN JAVA
+
+try keyword block where code that might throw an exception is placed catch block that handles the exception if it occurs finally the try block it will run no matter whatever running throw keyword when you want to explicitly throw exception.
+
+## Method ##
+
+1. Error is non recoverable in java. A java Program cant handle any sort of error 
+2. Exception is something that prevents the normal flow of the program in java. For example 
+3. In java, there's a class called "Throwable". It handles all the exceptions a/b, where b=>e The throwable class is itself divided into 2 categories > a.) Exceptions b.)Errors 
+5. The Exception object is itself divided into two parts > a.)Checked b.) Unchecked 
+6. Checked Exceptions happens at the compile time try to open a file which does not exist in java.
+
+7. Unchecked Exceptions these sort of exceptions are not detected by the compiler. For ex- ArithMatic Exception(/0)
+
+8. You can use multiple exceptions in a single java program.
+
+## Key Terms ##
+
+called throwing an exception in java. >> The Java run time environment (JRE) searches the call stack for block of code that can handle an exception >> if no handler is found, the program terminates and prints stack trace.
+
+>> When an error occurs, Java creates an exception object containing information about the error (type, message stack trace). >> The process
